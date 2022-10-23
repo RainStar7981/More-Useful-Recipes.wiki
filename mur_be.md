@@ -2,5 +2,5 @@
 
 ## 内容
 
-* `barrel_be.json`：添加基岩版的木桶配方
-* `cobweb_to_strings.json`：添加蜘蛛网合成9个线的配方
+* `barrel_be.json`：基岩版的木桶配方
+* `cobweb_to_strings.json`：蜘蛛网=线*9
